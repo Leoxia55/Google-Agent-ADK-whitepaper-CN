@@ -1,0 +1,139 @@
+# ====================================
+# Python 编译/缓存文件
+# ====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ====================================
+# 虚拟环境
+# ====================================
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# ====================================
+# UV 包管理器特定
+# ====================================
+.python-version
+
+# ====================================
+# Jupyter Notebook
+# ====================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ====================================
+# 环境配置文件（包含敏感信息）
+# ====================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ====================================
+# 数据库文件（自动生成）
+# ====================================
+*.db
+*.sqlite
+*.sqlite3
+my_agent_data.db
+
+# ====================================
+# 测试/覆盖率
+# ====================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+
+# ====================================
+# 构建文件
+# ====================================
+build/
+dist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ====================================
+# IDE / 编辑器
+# ====================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Jupyter
+.jupyter/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+
+# ====================================
+# 操作系统文件
+# ====================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# ====================================
+# 项目特定
+# ====================================
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+
+# 备份文件
+*.bak
+*.backup
+*~

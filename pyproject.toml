@@ -1,0 +1,10 @@
+[project]
+name = "google-adk-5days"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk[a2a]>=1.21.0",
+    "jupyterlab>=4.5.1",
+]
